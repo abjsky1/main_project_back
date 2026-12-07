@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abjsky1/main_project_front/main/src/assets/macross_wide.png" width="100%" alt="MACROSS 화주와 운송사를 잇는 매칭 플랫폼" />
+<img src="https://media.githubusercontent.com/media/abjsky1/main_project_front/main/src/assets/macross_wide.png" width="100%" alt="MACROSS 화주와 운송사를 잇는 매칭 플랫폼" />
 
 # MACROSS
 
